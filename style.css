@@ -1,0 +1,172 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: white;
+}
+
+header {
+  padding: 20px 40px;
+}
+
+.logo {
+  width: 100px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px;
+  gap: 60px;
+}
+
+.sol-kutu {
+  max-width: 400px;
+  padding: 30px;
+}
+
+.sol-kutu h1 {
+  font-size: 36px;
+  color: #0a66c2;
+  margin-bottom: 10px;
+}
+
+.sol-kutu p {
+  font-size: 18px;
+  color: #555;
+}
+
+.sağ-kutu {
+  width: 360px;
+  background-color: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #1d1d1d;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  background-color: white;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.ikon {
+  width: 18px;
+  height: 18px;
+}
+
+.divider {
+  border-top: 1px solid #ddd;
+  margin: 20px 0;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: bold;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.şifre-link {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #0a66c2;
+  text-decoration: none;
+}
+
+.şifre-link:hover {
+  text-decoration: underline;
+}
+
+.giriş-btn {
+  margin-top: 30px;
+  padding: 12px;
+  background-color: #0a66c2;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.giriş-btn:hover {
+  background-color: #004182;
+}
+
+p {
+  margin-top: 30px;
+  font-size: 14px;
+  text-align: center;
+}
+
+p a {
+  color: #0a66c2;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+p a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  margin-top: 60px;
+  padding: 30px;
+  text-align: center;
+  font-size: 13px;
+  color: #777;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+footer a {
+  color: #0a66c2;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+  .sol-kutu {
+    text-align: center;
+  }
+}
